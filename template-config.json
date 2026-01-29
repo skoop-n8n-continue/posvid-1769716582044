@@ -1,0 +1,70 @@
+{
+  "template_id": "zen-garden-dispensary-v1",
+  "name": "Zen Garden Dispensary Menu",
+  "created_at": "2026-01-29T10:00:00Z",
+  "version": "1.0.0",
+  
+  "theme": {
+    "style": "zen_garden_spa",
+    "description": "Premium calming video template with zen garden aesthetic, flowing water elements, and gentle animations. Luxury spa meets modern dispensary.",
+    "colors": [
+      "#8BA888",
+      "#F5F1E8",
+      "#D4AF76",
+      "#6B8E6B",
+      "#C9A566",
+      "#E8DFD0"
+    ],
+    "mood": "calming, premium, tranquil, natural, luxurious",
+    "tags": ["zen", "spa", "natural", "calming", "luxury", "botanical", "water", "organic"]
+  },
+  
+  "capabilities": {
+    "min_products": 1,
+    "max_products": 20,
+    "optimal_products": 6,
+    "supports_dynamic_layout": true
+  },
+  
+  "animation": {
+    "duration": 10,
+    "fps": 60,
+    "entrance_duration": 3,
+    "idle_duration": 7,
+    "exit_duration": 0,
+    "uses_plugins": ["MotionPathPlugin"]
+  },
+  
+  "assets": {
+    "background": "https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Fbackground-1769717088501.png",
+    "overlays": [
+      "https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Ffoliage-bottom-1769717093528.png",
+      "https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Fripple-effect-1769717122244.png"
+    ],
+    "icons": [
+      "assets/leaf-accent.svg",
+      "assets/water-particle.svg",
+      "assets/bamboo-divider.svg"
+    ],
+    "fonts": [
+      "Cormorant Garamond",
+      "Lato"
+    ]
+  },
+  
+  "technical": {
+    "resolution": "1920x1080",
+    "performance": "optimized",
+    "browser_compatibility": "chrome_latest",
+    "animation_style": "time_based_non_interactive"
+  },
+  
+  "features": {
+    "water_effects": true,
+    "foliage_overlay": true,
+    "floating_particles": true,
+    "depth_layering": true,
+    "responsive_layout": true,
+    "gentle_animations": true
+  }
+}

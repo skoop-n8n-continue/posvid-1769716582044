@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zen Garden Dispensary Menu</title>
+  
+  <!-- GSAP Core + Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/MotionPathPlugin.min.js"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Scene Container -->
+  <div id="scene">
+    <!-- Background Layer -->
+    <div id="background"></div>
+    
+    <!-- Water Effect Layer (behind products) -->
+    <div id="water-effects">
+      <div class="water-ripple ripple-1"></div>
+      <div class="water-ripple ripple-2"></div>
+      <div class="water-ripple ripple-3"></div>
+      
+      <!-- Floating water particles -->
+      <div class="water-particles">
+        <img src="assets/water-particle.svg" class="particle p1" alt="">
+        <img src="assets/water-particle.svg" class="particle p2" alt="">
+        <img src="assets/water-particle.svg" class="particle p3" alt="">
+        <img src="assets/water-particle.svg" class="particle p4" alt="">
+        <img src="assets/water-particle.svg" class="particle p5" alt="">
+      </div>
+    </div>
+    
+    <!-- Products Container (dynamically populated) -->
+    <div id="products-container"></div>
+    
+    <!-- Foreground Foliage Layer (above products) -->
+    <div id="foreground-layer">
+      <!-- Top foliage -->
+      <div class="foliage-top"></div>
+      
+      <!-- Bottom foliage -->
+      <div class="foliage-bottom"></div>
+      
+      <!-- Decorative leaf accents -->
+      <img src="assets/leaf-accent.svg" class="leaf-accent leaf-left" alt="">
+      <img src="assets/leaf-accent.svg" class="leaf-accent leaf-right" alt="">
+    </div>
+    
+    <!-- Subtle bamboo divider -->
+    <div class="bamboo-divider"></div>
+  </div>
+  
+  <!-- Animation Script -->
+  <script src="animation.js"></script>
+</body>
+</html>

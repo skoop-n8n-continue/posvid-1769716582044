@@ -1,0 +1,293 @@
+/* ========================================
+   RESET & BASE
+   ======================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Lato', sans-serif;
+  background: #F5F1E8;
+}
+
+/* ========================================
+   SCENE
+   ======================================== */
+#scene {
+  width: 1920px;
+  height: 1080px;
+  position: relative;
+  background: linear-gradient(135deg, #F5F1E8 0%, #E8DFD0 100%);
+  overflow: hidden;
+}
+
+/* ========================================
+   BACKGROUND
+   ======================================== */
+#background {
+  position: absolute;
+  inset: 0;
+  background-image: url('https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Fbackground-1769717088501.png');
+  background-size: cover;
+  background-position: center;
+  z-index: 0;
+  opacity: 0;
+}
+
+/* ========================================
+   WATER EFFECTS
+   ======================================== */
+#water-effects {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.water-ripple {
+  position: absolute;
+  width: 512px;
+  height: 512px;
+  background-image: url('https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Fripple-effect-1769717122244.png');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  mix-blend-mode: soft-light;
+}
+
+.ripple-1 {
+  top: 15%;
+  left: 20%;
+}
+
+.ripple-2 {
+  top: 50%;
+  right: 15%;
+}
+
+.ripple-3 {
+  bottom: 10%;
+  left: 40%;
+}
+
+/* Water Particles */
+.water-particles {
+  position: absolute;
+  inset: 0;
+}
+
+.particle {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  opacity: 0;
+}
+
+.p1 { top: 20%; left: 10%; }
+.p2 { top: 30%; right: 12%; }
+.p3 { bottom: 25%; left: 15%; }
+.p4 { top: 60%; left: 8%; }
+.p5 { bottom: 15%; right: 10%; }
+
+/* ========================================
+   PRODUCTS
+   ======================================== */
+#products-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  padding: 80px 120px;
+}
+
+.product {
+  position: absolute;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  transform: translateX(-100px);
+}
+
+/* Product Card Styling */
+.product-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 
+    0 8px 32px rgba(139, 168, 136, 0.15),
+    0 2px 8px rgba(107, 142, 107, 0.1);
+  border: 1px solid rgba(212, 175, 118, 0.2);
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.product-image {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  border-radius: 16px;
+  margin-bottom: 16px;
+  background: linear-gradient(135deg, rgba(245, 241, 232, 0.3) 0%, rgba(232, 223, 208, 0.3) 100%);
+}
+
+.product-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 600;
+  text-align: center;
+  margin: 12px 0 8px;
+  color: #3A4A3A;
+  line-height: 1.3;
+}
+
+.product-price {
+  font-family: 'Lato', sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  text-align: center;
+  color: #C9A566;
+  letter-spacing: 0.5px;
+  margin: 8px 0;
+}
+
+.product-meta {
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  font-weight: 300;
+  text-align: center;
+  margin-top: 8px;
+  color: #6B8E6B;
+  letter-spacing: 0.3px;
+  opacity: 0.9;
+}
+
+/* ========================================
+   FOREGROUND LAYER
+   ======================================== */
+#foreground-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 100;
+}
+
+.foliage-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 400px;
+  background-image: url('https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Ffoliage-bottom-1769717093528.png');
+  background-size: cover;
+  background-position: top center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transform: translateY(-50px);
+}
+
+.foliage-bottom {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  background-image: url('https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen%2Ffoliage-bottom-1769717093528.png');
+  background-size: cover;
+  background-position: bottom center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transform: translateY(50px) scaleY(-1);
+}
+
+/* Decorative Leaf Accents */
+.leaf-accent {
+  position: absolute;
+  width: 120px;
+  height: 180px;
+  opacity: 0;
+}
+
+.leaf-left {
+  top: 35%;
+  left: 40px;
+  transform: rotate(-15deg);
+}
+
+.leaf-right {
+  top: 40%;
+  right: 40px;
+  transform: rotate(15deg) scaleX(-1);
+}
+
+/* ========================================
+   BAMBOO DIVIDER
+   ======================================== */
+.bamboo-divider {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background-image: url('assets/bamboo-divider.svg');
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  z-index: 90;
+}
+
+/* ========================================
+   RESPONSIVE PRODUCT LAYOUTS
+   ======================================== */
+/* Positions will be calculated dynamically in JavaScript */
+/* Base styling only - actual positions set via JS */
+
+/* ========================================
+   SUBTLE ANIMATIONS & EFFECTS
+   ======================================== */
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes waterFlow {
+  0% { transform: translateX(0) scale(1); }
+  50% { transform: translateX(10px) scale(1.05); }
+  100% { transform: translateX(0) scale(1); }
+}
+
+/* Soft glow effect for products */
+.product-card::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(212, 175, 118, 0.15), rgba(139, 168, 136, 0.15));
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  z-index: -1;
+}
+
+/* ========================================
+   PERFORMANCE OPTIMIZATIONS
+   ======================================== */
+.product,
+.water-ripple,
+.particle,
+.foliage-top,
+.foliage-bottom,
+.leaf-accent {
+  will-change: transform, opacity;
+}
+
+#background {
+  will-change: opacity, transform;
+}

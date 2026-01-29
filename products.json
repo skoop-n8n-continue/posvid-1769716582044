@@ -1,0 +1,84 @@
+{
+  "products": [
+    {
+      "id": "4575638",
+      "name": "Money Saki 1g Preroll",
+      "category": "Distillate Cartridge",
+      "vendor": "Hansen Pharms",
+      "price": "2.5",
+      "image_url": "https://leaflogixmedia.blob.core.windows.net/product-image/59ac7f72-a2df-43d7-84ff-33e4e4542306.jpg",
+      "discounted_price": 0,
+      "description": "",
+      "quantityAvailable": 4,
+      "quantityUnits": "Quantity",
+      "unitWeight": 0.5,
+      "flowerEquivalentUnits": "g",
+      "strainType": "Sativa",
+      "labResults": [
+        {
+          "labTest": "THC",
+          "value": 75.09,
+          "labResultUnitId": 2,
+          "labResultUnit": "Percentage"
+        }
+      ]
+    },
+    {
+      "id": "4575639",
+      "name": "DIME Disposable 0.9g | Blueberry Lemon Haze",
+      "category": "All-In-One Vape",
+      "vendor": "Hansen Pharms",
+      "price": "3.5",
+      "image_url": "https://leaflogixmedia.blob.core.windows.net/product-image/f99962c5-1a0c-433f-af55-128a01164a8a.jpg",
+      "discounted_price": 2.5,
+      "description": "This flavor profile is a cross between Super Lemon Haze and Blueberry Haze. The sweet and sour strain provides an uplifting energetic buzz, becoming more euphoric as you smoke it.",
+      "strainType": "Sativa",
+      "labResults": [
+        {
+          "labTest": "THC",
+          "value": 82.3,
+          "labResultUnitId": 2,
+          "labResultUnit": "Percentage"
+        }
+      ]
+    },
+    {
+      "id": "4575640",
+      "name": "Blueberry Muffin Live Rosin Cartridge | 0.5g",
+      "category": "Rosin Cartridge",
+      "vendor": "Hansen Pharms",
+      "price": "4.0",
+      "image_url": "https://leaflogixmedia.blob.core.windows.net/product-image/b700983b-37ac-44a4-afac-e6324edd05d1.jpg",
+      "discounted_price": 0,
+      "description": "Tropical Kiwi presents an exceptional hybrid blend, born from the union of Trop Cherry and Kiwi Kush. This delightful mix offers a sweet and creamy palette.",
+      "strainType": "Hybrid",
+      "labResults": [
+        {
+          "labTest": "THC",
+          "value": 68.5,
+          "labResultUnitId": 2,
+          "labResultUnit": "Percentage"
+        }
+      ]
+    },
+    {
+      "id": "4575641",
+      "name": "Purple Punch Live Resin",
+      "category": "Concentrate",
+      "vendor": "Hansen Pharms",
+      "price": "5.0",
+      "image_url": "https://leaflogixmedia.blob.core.windows.net/product-image/b700983b-37ac-44a4-afac-e6324edd05d1.jpg",
+      "discounted_price": 3.5,
+      "description": "Sweet grape and berry flavors with a potent relaxing effect.",
+      "strainType": "Indica",
+      "labResults": [
+        {
+          "labTest": "THC",
+          "value": 89.2,
+          "labResultUnitId": 2,
+          "labResultUnit": "Percentage"
+        }
+      ]
+    }
+  ]
+}

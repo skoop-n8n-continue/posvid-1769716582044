@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Tranquil Dream",
+      "price": "$45.00",
+      "image_url": "https://via.placeholder.com/280x320/8BA888/FFFFFF?text=Product+1",
+      "meta": "22.5% THC | Indica | 3.5g"
+    },
+    {
+      "id": "prod_002",
+      "name": "Morning Zen",
+      "price": "$38.00",
+      "image_url": "https://via.placeholder.com/280x320/6B8E6B/FFFFFF?text=Product+2",
+      "meta": "18.2% THC | Sativa | 3.5g"
+    },
+    {
+      "id": "prod_003",
+      "name": "Garden Bliss",
+      "price": "$42.00",
+      "image_url": "https://via.placeholder.com/280x320/D4AF76/FFFFFF?text=Product+3",
+      "meta": "20.1% THC | Hybrid | 3.5g"
+    },
+    {
+      "id": "prod_004",
+      "name": "Serenity Flow",
+      "price": "$50.00",
+      "image_url": "https://via.placeholder.com/280x320/C9A566/FFFFFF?text=Product+4",
+      "meta": "24.3% THC | Indica | 3.5g"
+    },
+    {
+      "id": "prod_005",
+      "name": "Natural Balance",
+      "price": "$36.00",
+      "image_url": "https://via.placeholder.com/280x320/8BA888/FFFFFF?text=Product+5",
+      "meta": "16.8% THC | Hybrid | 3.5g"
+    },
+    {
+      "id": "prod_006",
+      "name": "Calm Waters",
+      "price": "$44.00",
+      "image_url": "https://via.placeholder.com/280x320/6B8E6B/FFFFFF?text=Product+6",
+      "meta": "21.5% THC | Indica | 3.5g"
+    }
+  ]
+}
